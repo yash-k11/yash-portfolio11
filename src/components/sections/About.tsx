@@ -56,7 +56,7 @@ export default function About() {
           </p>
         </motion.div>
 
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
+        <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
           {/* Bio Section */}
           <motion.div
             initial={{ opacity: 0, x: -20 }}

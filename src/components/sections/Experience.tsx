@@ -73,23 +73,23 @@ function TimelineItem({ experience, index, isLast }: { experience: typeof experi
   return (
     <motion.div
       ref={ref}
-      initial={{ opacity: 0, x: index % 2 === 0 ? -20 : 20 }}
-      animate={isInView ? { opacity: 1, x: 0 } : {}}
-      transition={{ duration: 0.6, delay: index * 0.2 }}
-      className="relative pl-8 md:pl-0"
+      initial={{ opacity: 0, y: 20 }}
+      animate={isInView ? { opacity: 1, y: 0 } : {}}
+      transition={{ duration: 0.6, delay: index * 0.15 }}
+      className="relative pl-8 lg:pl-0"
     >
-      {/* Timeline line */}
+      {/* Timeline line - mobile only */}
       {!isLast && (
-        <div className="absolute left-[11px] md:left-1/2 top-8 w-0.5 h-full bg-border md:-translate-x-1/2" />
+        <div className="absolute left-[11px] lg:left-1/2 top-8 w-0.5 h-full bg-border lg:-translate-x-1/2" />
       )}
 
-      <div className={`md:flex items-start gap-8 ${index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'}`}>
+      <div className={`lg:flex items-start gap-6 lg:gap-8 ${index % 2 === 0 ? 'lg:flex-row' : 'lg:flex-row-reverse'}`}>
         {/* Content */}
         <motion.div
-          whileHover={{ y: -5 }}
-          className={`flex-1 p-6 rounded-2xl glass-card ${index % 2 === 0 ? 'md:text-right' : ''}`}
+          whileHover={{ y: -3 }}
+          className={`flex-1 p-4 sm:p-6 rounded-xl sm:rounded-2xl glass-card ${index % 2 === 0 ? 'lg:text-right' : ''}`}
         >
-          <div className={`flex items-center gap-2 mb-2 ${index % 2 === 0 ? 'md:justify-end' : ''}`}>
+          <div className={`flex items-center gap-2 mb-2 flex-wrap ${index % 2 === 0 ? 'lg:justify-end' : ''}`}>
             <span className={`px-2 py-0.5 text-xs font-medium rounded-full ${
               experience.type === 'full-time' 
                 ? 'bg-primary/10 text-primary' 
@@ -99,26 +99,26 @@ function TimelineItem({ experience, index, isLast }: { experience: typeof experi
             </span>
           </div>
           
-          <h3 className="font-display font-semibold text-xl mb-1">{experience.title}</h3>
-          <h4 className="text-primary font-medium mb-2">{experience.company}</h4>
+          <h3 className="font-display font-semibold text-lg sm:text-xl mb-1">{experience.title}</h3>
+          <h4 className="text-primary font-medium text-sm sm:text-base mb-2">{experience.company}</h4>
           
-          <div className={`flex flex-wrap gap-3 text-sm text-muted-foreground mb-4 ${index % 2 === 0 ? 'md:justify-end' : ''}`}>
+          <div className={`flex flex-wrap gap-2 sm:gap-3 text-xs sm:text-sm text-muted-foreground mb-3 sm:mb-4 ${index % 2 === 0 ? 'lg:justify-end' : ''}`}>
             <span className="flex items-center gap-1">
-              <Calendar className="w-4 h-4" />
+              <Calendar className="w-3 h-3 sm:w-4 sm:h-4" />
               {experience.period}
             </span>
             <span className="flex items-center gap-1">
-              <MapPin className="w-4 h-4" />
+              <MapPin className="w-3 h-3 sm:w-4 sm:h-4" />
               {experience.location}
             </span>
           </div>
           
-          <p className="text-muted-foreground mb-4">{experience.description}</p>
+          <p className="text-muted-foreground text-sm sm:text-base mb-3 sm:mb-4">{experience.description}</p>
           
-          <ul className={`space-y-2 ${index % 2 === 0 ? 'md:text-right' : ''}`}>
+          <ul className={`space-y-1.5 sm:space-y-2 ${index % 2 === 0 ? 'lg:text-right' : ''}`}>
             {experience.achievements.map((achievement, i) => (
-              <li key={i} className="text-sm text-muted-foreground flex items-start gap-2">
-                <span className={`text-primary mt-1 ${index % 2 === 0 ? 'md:order-2' : ''}`}>•</span>
+              <li key={i} className="text-xs sm:text-sm text-muted-foreground flex items-start gap-2">
+                <span className={`text-primary mt-0.5 sm:mt-1 flex-shrink-0 ${index % 2 === 0 ? 'lg:order-2' : ''}`}>•</span>
                 <span>{achievement}</span>
               </li>
             ))}
@@ -126,11 +126,11 @@ function TimelineItem({ experience, index, isLast }: { experience: typeof experi
         </motion.div>
 
         {/* Timeline dot */}
-        <div className="absolute left-0 md:relative md:left-auto flex items-center justify-center">
+        <div className="absolute left-0 lg:relative lg:left-auto flex items-center justify-center top-4 lg:top-0">
           <motion.div
             initial={{ scale: 0 }}
             animate={isInView ? { scale: 1 } : {}}
-            transition={{ duration: 0.4, delay: index * 0.2 + 0.2 }}
+            transition={{ duration: 0.4, delay: index * 0.15 + 0.2 }}
             className="w-6 h-6 rounded-full bg-primary flex items-center justify-center z-10"
           >
             <Briefcase className="w-3 h-3 text-primary-foreground" />
@@ -138,7 +138,7 @@ function TimelineItem({ experience, index, isLast }: { experience: typeof experi
         </div>
 
         {/* Spacer for alternating layout */}
-        <div className="hidden md:block flex-1" />
+        <div className="hidden lg:block flex-1" />
       </div>
     </motion.div>
   );
