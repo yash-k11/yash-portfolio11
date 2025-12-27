@@ -2,8 +2,8 @@ import { motion } from 'framer-motion';
 import { useInView } from 'framer-motion';
 import { useRef } from 'react';
 import { 
-  Code, Server, Database, Cloud, Wrench, 
-  Layout, Smartphone, Globe, Terminal, GitBranch 
+  Server, Database, Cloud, Wrench, 
+  Layout, Globe
 } from 'lucide-react';
 
 const skillCategories = [
@@ -86,12 +86,12 @@ function SkillBar({ name, level, delay }: { name: string; level: number; delay: 
   const isInView = useInView(ref, { once: true });
 
   return (
-    <div ref={ref} className="space-y-2">
-      <div className="flex justify-between text-sm">
-        <span className="font-medium">{name}</span>
-        <span className="text-muted-foreground">{level}%</span>
+    <div ref={ref} className="space-y-1.5 sm:space-y-2">
+      <div className="flex justify-between text-xs sm:text-sm">
+        <span className="font-medium truncate mr-2">{name}</span>
+        <span className="text-muted-foreground flex-shrink-0">{level}%</span>
       </div>
-      <div className="h-2 bg-secondary rounded-full overflow-hidden">
+      <div className="h-1.5 sm:h-2 bg-secondary rounded-full overflow-hidden">
         <motion.div
           initial={{ width: 0 }}
           animate={isInView ? { width: `${level}%` } : {}}
@@ -105,30 +105,30 @@ function SkillBar({ name, level, delay }: { name: string; level: number; delay: 
 
 export default function Skills() {
   const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: "-100px" });
+  const isInView = useInView(ref, { once: true, margin: "-50px" });
 
   return (
-    <section id="skills" className="section-padding relative bg-secondary/30">
+    <section id="skills" className="section-padding relative bg-secondary/30 overflow-hidden">
       <div className="container-custom">
         <motion.div
           ref={ref}
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6 }}
-          className="text-center mb-16"
+          className="text-center mb-10 sm:mb-16"
         >
-          <span className="inline-block px-4 py-2 rounded-full glass-card text-sm font-medium text-primary mb-4">
+          <span className="inline-block px-3 sm:px-4 py-1.5 sm:py-2 rounded-full glass-card text-xs sm:text-sm font-medium text-primary mb-3 sm:mb-4">
             Skills
           </span>
-          <h2 className="font-display text-3xl md:text-5xl font-bold mb-4">
+          <h2 className="font-display text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-3 sm:mb-4">
             Technical <span className="gradient-text">Expertise</span>
           </h2>
-          <p className="text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-muted-foreground text-sm sm:text-base max-w-2xl mx-auto">
             A comprehensive overview of my technical skills and proficiency levels
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 md:gap-6">
           {skillCategories.map((category, categoryIndex) => (
             <motion.div
               key={category.title}
@@ -136,15 +136,15 @@ export default function Skills() {
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.5, delay: categoryIndex * 0.1 }}
               whileHover={{ y: -5 }}
-              className="p-6 rounded-2xl glass-card"
+              className="p-4 sm:p-5 md:p-6 rounded-xl sm:rounded-2xl glass-card"
             >
-              <div className="flex items-center gap-3 mb-6">
-                <div className={`w-10 h-10 rounded-xl bg-gradient-to-br ${category.color} flex items-center justify-center`}>
-                  <category.icon className="w-5 h-5 text-white" />
+              <div className="flex items-center gap-2.5 sm:gap-3 mb-4 sm:mb-6">
+                <div className={`w-8 h-8 sm:w-10 sm:h-10 rounded-lg sm:rounded-xl bg-gradient-to-br ${category.color} flex items-center justify-center flex-shrink-0`}>
+                  <category.icon className="w-4 h-4 sm:w-5 sm:h-5 text-white" />
                 </div>
-                <h3 className="font-display font-semibold text-lg">{category.title}</h3>
+                <h3 className="font-display font-semibold text-base sm:text-lg">{category.title}</h3>
               </div>
-              <div className="space-y-4">
+              <div className="space-y-3 sm:space-y-4">
                 {category.skills.map((skill, skillIndex) => (
                   <SkillBar
                     key={skill.name}

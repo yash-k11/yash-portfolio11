@@ -111,12 +111,20 @@
 
 @layer base {
   * {
-    @apply border-border;
+    @apply border-border box-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
   }
 
   body {
     @apply bg-background text-foreground font-sans antialiased;
     font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+    width: 100%;
+    min-height: 100vh;
   }
 
   h1, h2, h3, h4, h5, h6 {
@@ -168,12 +176,55 @@
     animation: gradient 8s ease infinite;
   }
 
+  /* Mobile-first section padding with smooth scaling */
   .section-padding {
-    @apply py-16 sm:py-20 md:py-32 px-4 sm:px-6 md:px-8;
+    @apply py-12 px-4;
   }
 
+  @screen sm {
+    .section-padding {
+      @apply py-16 px-5;
+    }
+  }
+
+  @screen md {
+    .section-padding {
+      @apply py-20 px-6;
+    }
+  }
+
+  @screen lg {
+    .section-padding {
+      @apply py-28 px-8;
+    }
+  }
+
+  /* Container with safe area padding */
   .container-custom {
-    @apply max-w-7xl mx-auto;
+    @apply max-w-7xl mx-auto w-full;
+    padding-left: max(1rem, env(safe-area-inset-left));
+    padding-right: max(1rem, env(safe-area-inset-right));
+  }
+
+  @screen sm {
+    .container-custom {
+      padding-left: max(1.25rem, env(safe-area-inset-left));
+      padding-right: max(1.25rem, env(safe-area-inset-right));
+    }
+  }
+
+  @screen md {
+    .container-custom {
+      padding-left: max(1.5rem, env(safe-area-inset-left));
+      padding-right: max(1.5rem, env(safe-area-inset-right));
+    }
+  }
+
+  @screen lg {
+    .container-custom {
+      padding-left: max(2rem, env(safe-area-inset-left));
+      padding-right: max(2rem, env(safe-area-inset-right));
+    }
   }
 }
 
@@ -189,6 +240,19 @@
 
   .scrollbar-hide::-webkit-scrollbar {
     display: none;
+  }
+
+  /* Mobile touch target sizes */
+  .touch-target {
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  /* Prevent content overflow */
+  .overflow-safe {
+    max-width: 100%;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
   }
 }
 
@@ -222,13 +286,15 @@
   }
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
 /* Custom scrollbar for supported browsers */
 ::-webkit-scrollbar {
-  width: 8px;
+  width: 6px;
+}
+
+@media (min-width: 768px) {
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
 }
 
 ::-webkit-scrollbar-track {
@@ -241,4 +307,17 @@ html {
 
 ::-webkit-scrollbar-thumb:hover {
   @apply bg-primary/70;
+}
+
+/* Ensure images don't overflow */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Hide decorative elements on very small screens to prevent overflow */
+@media (max-width: 375px) {
+  .decorative-blob {
+    display: none;
+  }
 }
