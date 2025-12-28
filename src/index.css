@@ -178,24 +178,24 @@
 
   /* Mobile-first section padding with smooth scaling */
   .section-padding {
-    @apply py-12 px-4;
+    @apply py-8 px-4;
   }
 
   @screen sm {
     .section-padding {
-      @apply py-16 px-5;
+      @apply py-12 px-5;
     }
   }
 
   @screen md {
     .section-padding {
-      @apply py-20 px-6;
+      @apply py-16 px-6;
     }
   }
 
   @screen lg {
     .section-padding {
-      @apply py-28 px-8;
+      @apply py-24 px-8;
     }
   }
 
