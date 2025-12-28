@@ -12,7 +12,7 @@ export default function Hero() {
   };
 
   return (
-    <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <section id="home" className="relative min-h-[85vh] sm:min-h-screen flex items-center justify-center overflow-hidden pt-16 sm:pt-0">
       {/* 3D Particle Background */}
       <ParticleField />
       
@@ -21,7 +21,7 @@ export default function Hero() {
       <div className="hidden sm:block absolute top-1/4 -left-24 sm:left-0 md:left-[10%] w-32 h-32 sm:w-48 sm:h-48 md:w-72 md:h-72 lg:w-96 lg:h-96 bg-primary/20 rounded-full blur-[60px] sm:blur-[80px] md:blur-[100px] animate-pulse-slow decorative-blob" />
       <div className="hidden sm:block absolute bottom-1/4 -right-24 sm:right-0 md:right-[10%] w-32 h-32 sm:w-48 sm:h-48 md:w-72 md:h-72 lg:w-96 lg:h-96 bg-accent/20 rounded-full blur-[60px] sm:blur-[80px] md:blur-[100px] animate-pulse-slow decorative-blob" style={{ animationDelay: '2s' }} />
 
-      <div className="container-custom relative z-10 py-20 sm:py-0">
+      <div className="container-custom relative z-10 py-8 sm:py-0">
         <div className="max-w-4xl mx-auto text-center px-1">
           {/* Greeting */}
           <motion.div
