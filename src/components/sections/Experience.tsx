@@ -5,65 +5,47 @@ import { Briefcase, Calendar, MapPin, Award, ExternalLink } from 'lucide-react';
 
 const experiences = [
   {
-    title: 'Senior Software Engineer',
-    company: 'Tech Innovations Inc.',
-    location: 'San Francisco, CA',
-    period: '2022 - Present',
-    description: 'Leading a team of 5 engineers in developing scalable microservices architecture. Reduced system latency by 40% and improved deployment frequency by 3x.',
-    achievements: [
-      'Architected and deployed a real-time data pipeline processing 1M+ events/day',
-      'Mentored junior developers and established code review best practices',
-      'Led migration from monolith to microservices architecture',
-    ],
-    type: 'full-time',
-  },
+  title: 'Software Engineer',
+  company: 'WonderBiz Technologies',
+  location: 'Thane, India',
+  period: '2025 - Present',
+  description: 'Working as a Software Engineer on Industry 4.0 solutions, developing and maintaining scalable backend systems using .NET technologies. Actively involved in building microservices-based architectures, integrating industrial data systems, and improving application performance, reliability, and maintainability.',
+  achievements: [
+    'Developed and maintained RESTful APIs using ASP.NET Core and Web API',
+    'Worked on microservices architecture for industrial automation and digital transformation solutions',
+    'Collaborated with cross-functional teams to design and implement backend services',
+    'Integrated databases and optimized queries for better system performance',
+    'Followed clean architecture principles and industry best coding practices'
+  ],
+  type: 'full-time',
+}
+,
   {
-    title: 'Software Engineer',
-    company: 'Digital Solutions Co.',
-    location: 'New York, NY',
-    period: '2020 - 2022',
-    description: 'Full-stack development for enterprise SaaS platform. Implemented key features that increased user engagement by 60%.',
-    achievements: [
-      'Built responsive UI components used by 100K+ users daily',
-      'Optimized database queries reducing load times by 50%',
-      'Integrated third-party APIs for payment and analytics',
-    ],
-    type: 'full-time',
-  },
-  {
-    title: 'Software Engineering Intern',
-    company: 'StartupXYZ',
-    location: 'Remote',
-    period: 'Summer 2019',
-    description: 'Developed frontend features for the company\'s flagship product. Gained hands-on experience with agile methodologies.',
-    achievements: [
-      'Implemented user dashboard with real-time notifications',
-      'Contributed to open-source component library',
-      'Participated in daily standups and sprint planning',
-    ],
-    type: 'internship',
-  },
+  title: 'Java Developer Intern',
+  company: 'Java Sparx Solution',
+  location: 'Mumbai,Maharashtra',
+  period: 'July 2024 – August 2024',
+  description: 'Worked as a Java Developer Intern, gaining hands-on experience in core Java development and web-based application development. Contributed to backend logic and dynamic web pages while strengthening fundamentals of object-oriented programming and database management.',
+  achievements: [
+    'Developed and maintained JSP pages for dynamic web applications',
+    'Applied Core Java concepts including OOP, collections, and exception handling',
+    'Worked with DBMS concepts and integrated MySQL databases',
+    'Implemented basic CRUD operations using Java and JSP',
+    'Gained practical exposure to software development lifecycle and debugging'
+  ],
+  type: 'internship',
+}
+,
 ];
 
 const certifications = [
   {
-    title: 'AWS Solutions Architect',
-    issuer: 'Amazon Web Services',
-    date: '2023',
+    title: 'Google Data Analytics',
+    issuer: 'Google',
+    date: '2024',
     link: '#',
   },
-  {
-    title: 'Google Cloud Professional',
-    issuer: 'Google Cloud',
-    date: '2022',
-    link: '#',
-  },
-  {
-    title: 'Meta Frontend Developer',
-    issuer: 'Meta',
-    date: '2022',
-    link: '#',
-  },
+ 
 ];
 
 function TimelineItem({ experience, index, isLast }: { experience: typeof experiences[0]; index: number; isLast: boolean }) {

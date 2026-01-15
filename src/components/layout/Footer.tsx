@@ -42,10 +42,8 @@ export default function Footer() {
 
           {/* Copyright */}
           <p className="text-[11px] sm:text-xs md:text-sm text-muted-foreground order-2 md:order-3 flex items-center gap-1">
-            <span>© {currentYear} Alex Chen.</span>
-            <span className="hidden xs:inline">Built with</span>
-            <Heart className="inline-block w-3 h-3 sm:w-3.5 sm:h-3.5 text-red-500 mx-0.5" />
-            <span className="hidden xs:inline">React</span>
+            <span>© {currentYear} Yash Khandagale.</span>
+            
           </p>
         </div>
       </div>

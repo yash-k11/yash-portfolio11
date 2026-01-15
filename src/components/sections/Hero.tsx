@@ -43,7 +43,7 @@ export default function Hero() {
             className="font-display text-3xl xs:text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-4 sm:mb-6 leading-tight"
           >
             Hi, I'm{' '}
-            <span className="gradient-text">Alex Chen</span>
+            <span className="gradient-text">Yash Khandagale</span>
           </motion.h1>
 
           {/* Title */}
@@ -104,9 +104,9 @@ export default function Hero() {
             className="flex items-center justify-center gap-3 sm:gap-4"
           >
             {[
-              { icon: Github, href: 'https://github.com', label: 'GitHub' },
-              { icon: Linkedin, href: 'https://linkedin.com', label: 'LinkedIn' },
-              { icon: Mail, href: 'mailto:hello@example.com', label: 'Email' },
+              { icon: Github, href: 'https://github.com/yashkhandagale-dotcom', label: 'GitHub' },
+              { icon: Linkedin, href: 'https://www.linkedin.com/in/yash-khandagale-a18345261/', label: 'LinkedIn' },
+              { icon: Mail, href: 'mailto:yashkhandagale9619@gmail.com', label: 'Email' },
             ].map((social) => (
               <motion.a
                 key={social.label}

@@ -27,8 +27,8 @@ const highlights = [
 ];
 
 const techStack = [
-  'React', 'TypeScript', 'Next.js', 'Node.js', 'Python', 'PostgreSQL',
-  'AWS', 'Docker', 'GraphQL', 'Tailwind CSS', 'Git', 'MongoDB',
+  'React', 'TypeScript', 'Next.js', 'Node.js', 'Python', 'Dot NET','C#','MicroServices','ASP.NET Web API',
+   'Docker',  'Tailwind CSS', 'Git', 'MongoDB','Data Analytics'
 ];
 
 export default function About() {
@@ -66,9 +66,7 @@ export default function About() {
             <div className="space-y-4 sm:space-y-6">
               <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
                 I'm a <span className="text-foreground font-medium">Software Engineer</span> with 
-                5+ years of experience building scalable web applications and digital solutions. 
-                I specialize in full-stack development with a passion for creating seamless 
-                user experiences.
+                experience building scalable web applications and digital solutions. I specialize in full-stack development with a passion for creating seamless user experiences.
               </p>
               <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
                 My journey began with a curiosity for how things work, which led me to computer 

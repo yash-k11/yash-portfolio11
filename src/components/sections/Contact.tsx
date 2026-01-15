@@ -9,7 +9,7 @@ const socialLinks = [
   { icon: Github, href: 'https://github.com', label: 'GitHub' },
   { icon: Linkedin, href: 'https://linkedin.com', label: 'LinkedIn' },
   { icon: Twitter, href: 'https://twitter.com', label: 'Twitter' },
-  { icon: Mail, href: 'mailto:alex@example.com', label: 'Email' },
+  { icon: Mail, href: 'yashkhandagale9619@gmail.com', label: 'Email' },
 ];
 
 export default function Contact() {
@@ -95,7 +95,7 @@ export default function Contact() {
                 </div>
                 <div className="min-w-0 flex-1">
                   <p className="text-xs sm:text-sm text-muted-foreground">Email</p>
-                  <p className="font-medium text-sm sm:text-base group-hover:text-primary transition-colors truncate">alex@example.com</p>
+                  <p className="font-medium text-sm sm:text-base group-hover:text-primary transition-colors truncate">yashkhandagale9619@gmail.com</p>
                 </div>
               </motion.a>
 
@@ -108,7 +108,7 @@ export default function Contact() {
                 </div>
                 <div className="min-w-0 flex-1">
                   <p className="text-xs sm:text-sm text-muted-foreground">Location</p>
-                  <p className="font-medium text-sm sm:text-base">San Francisco, CA</p>
+                  <p className="font-medium text-sm sm:text-base">Mumbai,Maharashtra</p>
                 </div>
               </motion.div>
             </div>
@@ -162,7 +162,7 @@ export default function Contact() {
                     onChange={handleChange}
                     required
                     className="w-full px-3 sm:px-4 py-2.5 sm:py-3 rounded-lg sm:rounded-xl bg-secondary/50 border border-border focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all text-sm sm:text-base min-h-[44px]"
-                    placeholder="John Doe"
+                    placeholder="Name"
                   />
                 </motion.div>
 
@@ -182,7 +182,7 @@ export default function Contact() {
                     onChange={handleChange}
                     required
                     className="w-full px-3 sm:px-4 py-2.5 sm:py-3 rounded-lg sm:rounded-xl bg-secondary/50 border border-border focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all text-sm sm:text-base min-h-[44px]"
-                    placeholder="john@example.com"
+                    placeholder="Email@example.com"
                   />
                 </motion.div>
               </div>

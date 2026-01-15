@@ -12,11 +12,10 @@ const skillCategories = [
     icon: Layout,
     color: 'from-cyan-500 to-blue-500',
     skills: [
-      { name: 'React', level: 95 },
-      { name: 'TypeScript', level: 90 },
-      { name: 'Next.js', level: 85 },
-      { name: 'Tailwind CSS', level: 95 },
-      { name: 'Vue.js', level: 75 },
+      { name: 'React', level: 80 },
+      { name: 'TypeScript', level: 70 },
+      { name: 'Next.js', level: 65 },
+      { name: 'Tailwind CSS', level: 75 },
     ],
   },
   {
@@ -24,11 +23,12 @@ const skillCategories = [
     icon: Server,
     color: 'from-violet-500 to-purple-500',
     skills: [
-      { name: 'Node.js', level: 90 },
+      { name: 'Node.js', level: 70 },
       { name: 'Python', level: 85 },
-      { name: 'Express.js', level: 88 },
-      { name: 'GraphQL', level: 80 },
-      { name: 'REST APIs', level: 92 },
+      { name: 'REST APIs', level: 70 },
+      { name: 'ASP.NET Web API', level: 70 },
+
+      
     ],
   },
   {
@@ -36,11 +36,10 @@ const skillCategories = [
     icon: Database,
     color: 'from-emerald-500 to-teal-500',
     skills: [
-      { name: 'PostgreSQL', level: 88 },
-      { name: 'MongoDB', level: 85 },
+      { name: 'PostgreSQL', level: 70 },
+      { name: 'MongoDB', level: 72 },
       { name: 'Redis', level: 75 },
       { name: 'MySQL', level: 80 },
-      { name: 'Prisma', level: 82 },
     ],
   },
   {
@@ -48,11 +47,9 @@ const skillCategories = [
     icon: Cloud,
     color: 'from-orange-500 to-amber-500',
     skills: [
-      { name: 'AWS', level: 80 },
-      { name: 'Docker', level: 85 },
-      { name: 'CI/CD', level: 82 },
+      { name: 'Docker', level: 65 },
+      { name: 'CI/CD', level: 60 },
       { name: 'Kubernetes', level: 70 },
-      { name: 'Vercel', level: 90 },
     ],
   },
   {
@@ -60,11 +57,9 @@ const skillCategories = [
     icon: Wrench,
     color: 'from-pink-500 to-rose-500',
     skills: [
-      { name: 'Git', level: 95 },
-      { name: 'VS Code', level: 95 },
-      { name: 'Figma', level: 80 },
-      { name: 'Postman', level: 88 },
-      { name: 'Linux', level: 78 },
+      { name: 'Git', level: 83 },
+      { name: 'VS Code', level: 75 },
+      { name: 'Postman', level: 80 },
     ],
   },
   {
@@ -72,11 +67,10 @@ const skillCategories = [
     icon: Globe,
     color: 'from-indigo-500 to-blue-500',
     skills: [
-      { name: 'Agile/Scrum', level: 90 },
-      { name: 'Testing', level: 85 },
-      { name: 'SEO', level: 75 },
-      { name: 'Performance', level: 88 },
-      { name: 'Accessibility', level: 82 },
+      { name: 'Agile/Scrum', level: 70 },
+      { name: 'Testing', level: 65 },
+      { name: 'Performance', level: 68 },
+      { name: 'Accessibility', level: 72 },
     ],
   },
 ];
